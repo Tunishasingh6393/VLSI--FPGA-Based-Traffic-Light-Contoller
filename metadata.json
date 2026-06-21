@@ -1,0 +1,6 @@
+{
+  "name": "FPGA-Based Traffic Light Controller",
+  "description": "An interactive digital design playground and documentation hub for a parameterizable FPGA-based Traffic Light Controller with FSM timing, vehicle sensors, pedestrian walk request, and emergency pre-emption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
