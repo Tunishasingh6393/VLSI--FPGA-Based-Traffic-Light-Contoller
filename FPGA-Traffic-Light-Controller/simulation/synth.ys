@@ -1,0 +1,29 @@
+# =============================================================================
+# File: simulation/synth.ys
+# Description: Automated Yosys Synthesis Script.
+#              Parses structural verilog, resolves hierarchical parameters,
+#              and maps logical gates onto FPGA hardware structures (Xilinx/Lattice).
+# SPDX-License-Identifier: Apache-2.0
+# =============================================================================
+
+# 1. Read individual structural verilog design files
+read_verilog rtl/clk_en.v
+read_verilog rtl/debounce_sync.v
+read_verilog rtl/timer.v
+read_verilog -I rtl/ rtl/traffic_fsm.v
+read_verilog rtl/top.v
+
+# 2. Check architecture hierarchy
+hierarchy -top top -chparam FPGA_CLK_HZ 50000000
+
+# 3. Translate and optimize gate logic
+proc; opt; fsm; opt; memory; opt
+
+# 4. Map logic specific to Xilinx tech library primitives
+synth_xilinx -flatten -top top
+
+# 5. Extract critical statistics & hardware cell count report
+stat
+
+# 6. Save gate assembly logic schematic structures
+write_json build/traffic_synth.json

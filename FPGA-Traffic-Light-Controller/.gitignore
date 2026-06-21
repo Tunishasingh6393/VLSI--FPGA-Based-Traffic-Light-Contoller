@@ -1,0 +1,16 @@
+# Compiled Verilog outputs
+*.vvp
+*.vcd
+*.log
+
+# Xilinx Vivado folders
+.Xil/
+build/
+*.bit
+*.bin
+*.jou
+*.log
+
+# OS-specific temporary files
+.DS_Store
+Thumbs.db

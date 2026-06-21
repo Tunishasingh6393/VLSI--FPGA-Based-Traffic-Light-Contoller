@@ -1,0 +1,29 @@
+## =============================================================================
+## File: constraints/top_ice40.pcf
+## Target: iCE40 UltraPlus (iCE40UP5K-SG48) / iCEbreaker Board
+## Description: Physical IO Placement mappings.
+## SPDX-License-Identifier: Apache-2.0
+## =============================================================================
+
+## Oscillator (12 MHz input crystal clk clock)
+set_io clk_50m      35
+
+## Push Buttons and Sliders
+set_io rst_btn      10   # Button 1 for reset trigger
+set_io veh_ns_raw   2    # Pin 2 for NS vehicle sensor switch
+set_io veh_ew_raw   3    # Pin 3 for EW vehicle sensor switch
+set_io ped_btn_raw  4    # Pin 4 for pedestrian press request button
+set_io emergency_raw 43  # Switch SW1 for emergency preemption lock
+set_io night_raw    44   # Switch SW2 for blinking yellow night shift mode
+
+## LED Board mappings
+set_io NS_G         25   # LED LD1 (NS Green light)
+set_io NS_Y         26   # LED LD2 (NS Yellow light)
+set_io NS_R         27   # LED LD3 (NS Red light)
+
+set_io EW_G         31   # LED LD4 (EW Green light)
+set_io EW_Y         32   # LED LD5 (EW Yellow light)
+set_io EW_R         34   # LED LD6 (EW Red light)
+
+set_io PED_WALK     37   # LED LD7 (Walk Active light)
+set_io PED_DONT     38   # LED LD8 (Dont Walk Stop light)

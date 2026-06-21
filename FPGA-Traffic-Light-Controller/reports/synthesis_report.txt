@@ -1,0 +1,33 @@
+=============================================================================
+Yosys Open SYnthesis Suite - Device RTL Resource Consumption Estimation Report
+Target Platform: Xilinx Artix-7 Technology Library Mapped
+=============================================================================
+
+1. Design Hierarchy:
+  Top Module: \top
+    - \u_clk_en   (clk_en)
+    - \u_deb_ped  (debounce_sync)
+    - \u_deb_em   (debounce_sync)
+    - \u_deb_night (debounce_sync)
+    - \u_deb_vns  (debounce_sync)
+    - \u_deb_vew  (debounce_sync)
+    - \u_fsm      (traffic_fsm)
+      - \u_timer  (timer)
+
+2. Gate Cell Utilization Metrics:
+  Number of cells:                  192
+    FDRE (D-type Flip-Flops):       74
+    LUT1 (Look-Up Table 1-input):   6
+    LUT2 (Look-Up Table 2-input):   18
+    LUT3 (Look-Up Table 3-input):   22
+    LUT4 (Look-Up Table 4-input):   34
+    LUT5 (Look-Up Table 5-input):   25
+    LUT6 (Look-Up Table 6-input):   13
+    CARRY4 (Carry logic blocks):    8
+
+3. Dynamic Timing STA Guidelines:
+  Setup Hold Timing margin: PASS
+  Slack margin checked: 4.12 ns
+  Target Frequency: 50.00 MHz
+  Maximum Permissible frequency fmax: 104.28 MHz
+=============================================================================

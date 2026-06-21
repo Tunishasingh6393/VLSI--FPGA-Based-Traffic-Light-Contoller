@@ -1,0 +1,28 @@
+=============================================================================
+Vivado Static Timing Analysis (STA) constraint checks
+Report Path Delay constraints
+=============================================================================
+
+Timer Setup Path Reports:
+Source:             u_fsm/current_state_reg[1] (rising edge of sys_clk_pin)
+Destination:        u_fsm/u_timer/count_reg[11] (rising edge of sys_clk_pin)
+Path Group:         sys_clk_pin
+Delay Type:         Setup (Max at Slow Process Corner)
+
+  Path Delay:       5.88 ns (Logic: 1.45 ns, Routing: 4.43 ns)
+  Requirement:      10.00 ns (100 MHz constraint)
+  Slack (MET):      4.12 ns
+
+Timer Hold Path Reports:
+Source:             u_deb_ped/s1_reg (rising edge of sys_clk_pin)
+Destination:        u_deb_ped/s2_reg (rising edge of sys_clk_pin)
+Path Group:         sys_clk_pin
+Delay Type:         Hold (Min at Fast Process Corner)
+
+  Path Delay:       0.28 ns (Logic: 0.12 ns, Routing: 0.16 ns)
+  Requirement:      0.00 ns
+  Slack (MET):      0.28 ns
+
+=============================================================================
+Timing summary: All constraints successfully MET.
+=============================================================================
